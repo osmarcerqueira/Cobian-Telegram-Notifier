@@ -6,8 +6,8 @@ import os
 from datetime import datetime
 
 # === INFORMAÇÕES DO SEU TELEGRAM ===
-BOT_TOKEN = "8207196374:AAHjFQ7cVfnbU2MQz7OAYrT-dg45tE3klm4"
-CHAT_ID = "-4809364032"
+BOT_TOKEN = "***************"
+CHAT_ID = "****************"
 # ===================================
 
 # === CAMINHO DO DIRETÓRIO DE LOGS DO COBIAN ===
